@@ -48,7 +48,7 @@ playRandomAudio();
 }
 
 function playRandomAudio(){
-    const audios = ["seanready.mp3", "tarkaready.mp3", "nathanready.mp3"];
+    const audios = ["seanready.mp3", "tarkaready.mp3", "nathanready.mp3", "lilyready.mp3"];
     const randomAudio = audios[Math.floor(Math.random() * audios.length )];
     const audio = new Audio (randomAudio);
     audio.play();
