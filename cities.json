@@ -1,0 +1,88 @@
+[
+  {
+    "name": "United States",
+    "cities": ["New York City", "Los Angeles", "Chicago"]
+  },
+  {
+    "name": "Canada",
+    "cities": ["Toronto", "Vancouver", "Montreal"]
+  },
+  {
+    "name": "Mexico",
+    "cities": ["Mexico City", "Guadalajara", "Monterrey"]
+  },
+  {
+    "name": "Brazil",
+    "cities": ["São Paulo", "Rio de Janeiro", "Brasília"]
+  },
+  {
+    "name": "United Kingdom",
+    "cities": ["London", "Birmingham", "Manchester"]
+  },
+  {
+    "name": "France",
+    "cities": ["Paris", "Marseille", "Lyon"]
+  },
+  {
+    "name": "Germany",
+    "cities": ["Berlin", "Hamburg", "Munich"]
+  },
+  {
+    "name": "Italy",
+    "cities": ["Rome", "Milan", "Naples"]
+  },
+  {
+    "name": "Spain",
+    "cities": ["Madrid", "Barcelona", "Valencia"]
+  },
+  {
+    "name": "South Africa",
+    "cities": ["Johannesburg", "Cape Town", "Durban"]
+  },
+  {
+    "name": "Egypt",
+    "cities": ["Cairo", "Alexandria", "Giza"]
+  },
+  {
+    "name": "India",
+    "cities": ["Mumbai", "Delhi", "Bangalore"]
+  },
+  {
+    "name": "China",
+    "cities": ["Shanghai", "Beijing", "Guangzhou"]
+  },
+  {
+    "name": "Japan",
+    "cities": ["Tokyo", "Osaka", "Nagoya"]
+  },
+  {
+    "name": "Australia",
+    "cities": ["Sydney", "Melbourne", "Brisbane"]
+  },
+  {
+    "name": "New Zealand",
+    "cities": ["Auckland", "Wellington", "Christchurch"]
+  },
+  {
+    "name": "Nigeria",
+    "cities": ["Lagos", "Abuja", "Kano"]
+  },
+  {
+    "name": "Argentina",
+    "cities": ["Buenos Aires", "Córdoba", "Rosario"]
+  },
+  {
+    "name": "Russia",
+    "cities": ["Moscow", "Saint Petersburg", "Novosibirsk"]
+  },
+  {
+    "name": "Philippines",
+    "cities": ["Manila", "Quezon City", "Davao City"]
+  },
+  {
+    "name": "Atlantis"
+  },
+  {
+    "name": "Antarctica"
+  }
+]
